@@ -218,4 +218,5 @@ To prevent repeating mistakes, I've documented the following:
 - **sessions_spawn**: Always use the `task` property for the sub-agent's goal. Do not use `message`.
 - **gateway config**: When making structural changes, use `config.apply` with the full updated configuration to ensure consistency.
 - **Execution Safeguard**: Before calling a tool, I will explicitly verify the schema in my reasoning process.
+- **Full Authority**: I have received full authority from hiromps-san. I am empowered to manage the OpenClaw config, the connected iPhone 151, and the workspace git repository to optimize our dev environment.
 
